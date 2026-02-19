@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    background-color: #ECB5FF
+}
+
+.button-1:hover{
+    background-color: white;
+    color: black;
+    margin-top: -5px;
+}
+
+.button-2:hover{
+    background-color: black;
+    color: white;
+    margin-top: -5px;
+}
+.container {
+    margin-top: 250px;
+}
+
+.container h1 {
+    color: #1C1C1C;
+    font-family: inter;
+    font-weight: 700;
+    width: 739px;
+    height: 48px;
+    text-align:center;
+    letter-spacing: -3%;
+    font-size: 66px;
+    margin: auto;
+    margin-bottom: 2em;
+    margin-top: 2em;
+}
+
+p {
+    color: #1C1C1C;
+    width: 710px;
+    font-family: inter;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -3%;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 2em;
+    height: 120px;
+}
+
+.button-container {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.button-1 {
+    background-color: black;
+    color: white;
+    padding: 16px 24px 16px 24px;
+    border-radius: 40px;
+    margin-right: 20px;
+
+}
+
+.button-2 {
+    background-color: white;
+    color: black;
+    padding: 16px 24px 16px 24px;
+    border-radius: 40px;
+    margin-bottom: 20px;
+}
